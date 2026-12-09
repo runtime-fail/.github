@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="128" viewBox="0 0 840 128" fill="none">
+  <style>
+    .step { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; fill: #e64a50; font-weight: 600; letter-spacing: 0.05em; }
+    .head { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13.5px; font-weight: 600; fill: #141414; }
+    .sub  { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; fill: #656160; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="839" height="127" rx="10" fill="#fafafa" stroke="#dedcdc"/>
+
+  <!-- Node 1 -->
+  <rect x="18" y="18" width="176" height="92" rx="8" fill="#ffffff" stroke="#e2e0de"/>
+  <text class="step" x="32" y="39">INPUT</text>
+  <text class="head" x="32" y="61">Native Target</text>
+  <text class="sub"  x="32" y="81">C/C++ · PE · ELF</text>
+  <text class="sub"  x="32" y="96">Console binaries</text>
+
+  <!-- Arrow 1 -->
+  <path d="M198 64H224" stroke="#c8c5c3" stroke-width="1.5"/>
+  <path d="M220 59.5L225 64L220 68.5" stroke="#e64a50" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Node 2 -->
+  <rect x="228" y="18" width="176" height="92" rx="8" fill="#ffffff" stroke="#e2e0de"/>
+  <text class="step" x="242" y="39">LIFT / BUILD</text>
+  <text class="head" x="242" y="61">Recomp &amp; Clang</text>
+  <text class="sub"  x="242" y="81">Static recomp → C</text>
+  <text class="sub"  x="242" y="96">Emscripten / LLVM</text>
+
+  <!-- Arrow 2 -->
+  <path d="M408 64H434" stroke="#c8c5c3" stroke-width="1.5"/>
+  <path d="M430 59.5L435 64L430 68.5" stroke="#e64a50" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Node 3 -->
+  <rect x="438" y="18" width="176" height="92" rx="8" fill="#ffffff" stroke="#e2e0de"/>
+  <text class="step" x="452" y="39">SHIM LAYER</text>
+  <text class="head" x="452" y="61">Web Subsystems</text>
+  <text class="sub"  x="452" y="81">WebGL · WebAudio</text>
+  <text class="sub"  x="452" y="96">OPFS · Net relays</text>
+
+  <!-- Arrow 3 -->
+  <path d="M618 64H644" stroke="#c8c5c3" stroke-width="1.5"/>
+  <path d="M640 59.5L645 64L640 68.5" stroke="#e64a50" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Node 4 -->
+  <rect x="648" y="18" width="174" height="92" rx="8" fill="#ffffff" stroke="#e64a50" stroke-opacity="0.65"/>
+  <text class="step" x="662" y="39">RUNTIME</text>
+  <text class="head" x="662" y="61">Browser Tab</text>
+  <text class="sub"  x="662" y="81">WASM + pthreads</text>
+  <text class="sub"  x="662" y="96">Local user assets</text>
+</svg>

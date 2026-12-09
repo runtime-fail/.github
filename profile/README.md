@@ -13,6 +13,8 @@
 
 <br>
 
+## Focus
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/runtime-fail/.github/main/assets/pillars-dark.svg">
@@ -21,9 +23,32 @@
   </picture>
 </div>
 
-<br>
+## Pipeline
 
-Most projects live in private repositories while in active development. Public releases and shared tooling land here as they stabilize.
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/runtime-fail/.github/main/assets/pipeline-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/runtime-fail/.github/main/assets/pipeline-light.svg">
+    <img alt="Pipeline: Native Target -> Recomp & Clang -> Web Subsystems -> Browser Tab" src="https://raw.githubusercontent.com/runtime-fail/.github/main/assets/pipeline-dark.svg" width="840">
+  </picture>
+</div>
+
+## How it works
+
+- **Execution:** Native C/C++ engines and statically recompiled binaries compiled down to WebAssembly with `SharedArrayBuffer` / pthread support where threading is required.
+- **Graphics & Audio:** Direct3D, OpenGL, and platform audio backends shimmed onto WebGL / WebAudio without requiring native plugins.
+- **Storage:** Client-side virtual filesystems backed by OPFS and IndexedDB—game data is mounted locally in the browser and never leaves your machine.
+- **Networking:** Native socket and lobby APIs bridged over WebSockets and WebRTC relays for multiplayer.
+
+| Layer | Technologies |
+|---|---|
+| Core & Recomp | `C` · `C++` · `LLVM` · `WebAssembly` |
+| Graphics & I/O | `WebGL` · `WebAudio` · `OPFS` · `Gamepad API` |
+| Tooling & Shims | `Python` · `JavaScript` · `Emscripten` · `PowerShell` |
+
+## Status
+
+Most projects live in private repositories while in active development. Public releases, libraries, and shared tooling land here as they stabilize.
 
 > [!IMPORTANT]
 > No game assets, keys, or proprietary binaries are ever distributed. Every port requires your own legally obtained copy. Not affiliated with or endorsed by any rights holder.
