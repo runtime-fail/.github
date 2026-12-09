@@ -1,5 +1,5 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
 contact_links:
   - name: Security vulnerability
     url: mailto:contact@runtime.fail
-    about: Report vulnerabilities privately by email instead of opening an issue.
+    about: Do not open a public issue. Report vulnerabilities privately to contact@runtime.fail.

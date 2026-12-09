@@ -29,7 +29,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/runtime-fail/.github/main/assets/pipeline-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/runtime-fail/.github/main/assets/pipeline-light.svg">
-    <img alt="Pipeline: Native Target -> Recomp & Clang -> Web Subsystems -> Browser Tab" src="https://raw.githubusercontent.com/runtime-fail/.github/main/assets/pipeline-dark.svg" width="840">
+    <img alt="Pipeline: Native Target to Recomp and Clang to Web Subsystems to Browser Tab" src="https://raw.githubusercontent.com/runtime-fail/.github/main/assets/pipeline-dark.svg" width="840">
   </picture>
 </div>
 
@@ -52,3 +52,8 @@ Most projects live in private repositories while in active development. Public r
 
 > [!IMPORTANT]
 > No game assets, keys, or proprietary binaries are ever distributed. Every port requires your own legally obtained copy. Not affiliated with or endorsed by any rights holder.
+
+## Security & Contributing
+
+- **Vulnerabilities:** Report security issues privately to [contact@runtime.fail](mailto:contact@runtime.fail) — see [`SECURITY.md`](../SECURITY.md) for scope and disclosure details.
+- **Bugs & PRs:** Check [`CONTRIBUTING.md`](../CONTRIBUTING.md) before opening a pull request. Never include game assets, keys, or proprietary binaries in issues, logs, or commits.

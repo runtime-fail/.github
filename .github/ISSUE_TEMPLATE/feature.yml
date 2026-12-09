@@ -1,0 +1,16 @@
+name: Feature / Improvement
+description: Propose a shim improvement, tooling addition, or optimization
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or limitation
+      description: What is missing, slow, or broken today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed approach
+      description: How should this work? Include API, shim, or toolchain details if applicable.
