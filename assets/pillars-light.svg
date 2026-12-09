@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="184" viewBox="0 0 840 184" fill="none">
+  <style>
+    .idx { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; fill: #e64a50; font-weight: 600; }
+    .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 600; fill: #141414; }
+    .desc { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12.5px; fill: #575352; }
+    .tag { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; fill: #8a8685; }
+  </style>
+
+  <!-- Card 1 -->
+  <rect x="0.5" y="0.5" width="411" height="84" rx="10" fill="#fafafa" stroke="#dedcdc"/>
+  <text class="idx" x="20" y="27">01</text>
+  <text class="title" x="44" y="27">Web Ports</text>
+  <text class="desc" x="20" y="49">Native games compiled to WebAssembly &amp; WebGL.</text>
+  <text class="tag" x="20" y="69">C · C++ · WASM · WebGL</text>
+
+  <!-- Card 2 -->
+  <rect x="428.5" y="0.5" width="411" height="84" rx="10" fill="#fafafa" stroke="#dedcdc"/>
+  <text class="idx" x="448" y="27">02</text>
+  <text class="title" x="472" y="27">Static Recompilation</text>
+  <text class="desc" x="448" y="49">Lifting console &amp; native binaries into portable C.</text>
+  <text class="tag" x="448" y="69">C · LLVM · Python</text>
+
+  <!-- Card 3 -->
+  <rect x="0.5" y="99.5" width="411" height="84" rx="10" fill="#fafafa" stroke="#dedcdc"/>
+  <text class="idx" x="20" y="126">03</text>
+  <text class="title" x="44" y="126">Reverse Engineering</text>
+  <text class="desc" x="20" y="148">File formats, networking shims, engine internals.</text>
+  <text class="tag" x="20" y="168">C · JavaScript · Netcode</text>
+
+  <!-- Card 4 -->
+  <rect x="428.5" y="99.5" width="411" height="84" rx="10" fill="#fafafa" stroke="#dedcdc"/>
+  <text class="idx" x="448" y="126">04</text>
+  <text class="title" x="472" y="126">Tooling &amp; Glue</text>
+  <text class="desc" x="448" y="148">Build pipelines, asset loaders, runtime shims.</text>
+  <text class="tag" x="448" y="168">Python · JS · PowerShell</text>
+</svg>

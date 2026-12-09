@@ -1,26 +1,29 @@
-# runtime.fail
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/runtime-fail/.github/main/assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/runtime-fail/.github/main/assets/banner-light.svg">
+    <img alt="runtime.fail — Native software, running in a browser tab." src="https://raw.githubusercontent.com/runtime-fail/.github/main/assets/banner-dark.svg" width="840">
+  </picture>
 
-We take software that was never meant to run in a browser and make it run in a browser.
+  <br><br>
 
-## What we work on
+  <a href="https://runtime.fail"><img src="https://img.shields.io/badge/web-runtime.fail-e64a50?style=flat-square&labelColor=0b0b0b" alt="runtime.fail"></a>
+  <a href="mailto:contact@runtime.fail"><img src="https://img.shields.io/badge/contact-contact%40runtime.fail-262626?style=flat-square&labelColor=0b0b0b" alt="contact@runtime.fail"></a>
+</div>
 
-- **Web ports.** Native games compiled to WebAssembly, with WebGL rendering and web-friendly networking and input.
-- **Static recompilation.** Turning console binaries into portable C so they can be rebuilt for new targets.
-- **Reverse engineering.** File formats, network protocols, engine internals.
-- **Tooling.** The scripts and toolchains that make the above repeatable.
+<br>
 
-## Stack
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/runtime-fail/.github/main/assets/pillars-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/runtime-fail/.github/main/assets/pillars-light.svg">
+    <img alt="Focus areas: Web Ports, Static Recompilation, Reverse Engineering, Tooling & Glue" src="https://raw.githubusercontent.com/runtime-fail/.github/main/assets/pillars-dark.svg" width="840">
+  </picture>
+</div>
 
-C, C++, Python, JavaScript, WebAssembly, WebGL, a lot of PowerShell glue we're not proud of.
+<br>
 
-## Status
+Most projects live in private repositories while in active development. Public releases and shared tooling land here as they stabilize.
 
-Most projects are private while they're in progress. Anything public will show up in the pinned repos.
-
-## Notes
-
-No game assets are ever distributed. You need your own legally obtained copy of any game. We're not affiliated with or endorsed by any rights holder.
-
-## Contact
-
-contact@runtime.fail · https://runtime.fail
+> [!IMPORTANT]
+> No game assets, keys, or proprietary binaries are ever distributed. Every port requires your own legally obtained copy. Not affiliated with or endorsed by any rights holder.

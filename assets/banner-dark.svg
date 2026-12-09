@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="200" viewBox="0 0 840 200" fill="none">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#1d1d1d"/>
+    </pattern>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; letter-spacing: 0.06em; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; fill: #979392; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      .dot { animation: pulse 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="840" height="200" rx="12" fill="#0b0b0b"/>
+  <rect width="840" height="200" rx="12" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="839" height="199" rx="11.5" stroke="#222222"/>
+
+  <!-- Top bar -->
+  <circle class="dot" cx="28" cy="28" r="3.5" fill="#e64a50"/>
+  <text class="mono" x="40" y="32" fill="#979392">runtime.fail</text>
+  <text class="mono" x="812" y="32" fill="#555555" text-anchor="end">wasm · recomp · re</text>
+
+  <!-- Official runtime.fail vector wordmark -->
+  <svg x="250" y="62" width="340" height="58" viewBox="148 -1560 9323.68 1585">
+    <g transform="scale(1 -1)">
+      <path fill="#f1f0ef" transform="translate(0.000 0)" d="M148 0H368V679C368 826 480 930 634 930C680 930 733 922 749 918V1128C726 1131 684 1134 656 1134C525 1134 414 1060 373 938H361V1118H148Z"/>
+      <path fill="#f1f0ef" transform="translate(658.880 0)" d="M529 -14C683 -14 803 55 873 217L874 0H1085V1118H864V456C864 279 753 178 604 178C458 178 368 274 368 435V1118H148V408C148 132 301 -14 529 -14Z"/>
+      <path fill="#f1f0ef" transform="translate(1757.760 0)" d="M368 662C368 839 478 940 628 940C774 940 864 844 864 683V0H1084V710C1084 986 932 1132 704 1132C546 1132 429 1061 359 903L358 1118H148V0H368Z"/>
+      <path fill="#f1f0ef" transform="translate(2856.640 0)" d="M626 1118H403V1384H183V1118H20V939H183V284C183 94 300 -15 503 -15C554 -15 610 -8 657 8L618 184C591 178 548 172 525 172C438 172 403 212 403 302V939H626Z"/>
+      <path fill="#f1f0ef" transform="translate(3420.520 0)" d="M148 0H368V1118H148ZM259 1289C335 1289 398 1347 398 1419C398 1492 335 1550 259 1550C183 1550 120 1492 120 1419C120 1347 183 1289 259 1289Z"/>
+      <path fill="#f1f0ef" transform="translate(3803.400 0)" d="M148 0H368V695C368 858 474 944 597 944C715 944 801 865 801 746V0H1018V716C1018 849 1102 944 1241 944C1355 944 1451 881 1451 732V0H1671V754C1671 1008 1515 1137 1317 1137C1158 1137 1020 1053 963 902C919 1050 823 1137 677 1137C544 1137 419 1064 362 909L357 1118H148Z"/>
+      <path fill="#f1f0ef" transform="translate(5489.280 0)" d="M630 -23C869 -23 1040 94 1093 268L886 317C847 213 755 159 632 159C449 159 325 276 317 492H1110V570C1110 973 866 1132 611 1132C298 1132 96 895 96 551C96 204 300 -23 630 -23ZM318 656C330 817 436 950 612 950C781 950 876 832 892 656Z"/>
+      <path fill="#e64a50" transform="translate(6559.160 0)" d="M311 -15C393 -15 458 50 458 132C458 215 393 280 311 280C228 280 163 215 163 132C163 50 228 -15 311 -15Z"/>
+      <path fill="#e64a50" transform="translate(7047.040 0)" d="M702 1118H452V1216C452 1314 495 1368 600 1368C646 1368 677 1358 698 1352L749 1530C719 1541 653 1560 565 1560C388 1560 232 1455 232 1246V1118H20V939H232V0H452V939H702Z"/>
+      <path fill="#e64a50" transform="translate(7690.920 0)" d="M461 -25C642 -25 748 66 791 153H802V0H1015V742C1015 1065 758 1132 578 1132C379 1132 191 1054 115 854L322 800C353 876 435 953 581 953C721 953 795 881 795 757V751C795 672 710 673 513 650C302 626 83 570 83 316C83 96 248 -25 461 -25ZM510 152C387 152 299 207 299 313C299 428 401 470 525 487C593 496 763 514 796 546V403C796 272 689 152 510 152Z"/>
+      <path fill="#e64a50" transform="translate(8720.800 0)" d="M148 0H368V1118H148ZM259 1289C335 1289 398 1347 398 1419C398 1492 335 1550 259 1550C183 1550 120 1492 120 1419C120 1347 183 1289 259 1289Z"/>
+      <path fill="#e64a50" transform="translate(9103.680 0)" d="M368 1490H148V0H368Z"/>
+    </g>
+  </svg>
+
+  <text class="sub" x="420" y="148" text-anchor="middle">Native software, running in a browser tab.</text>
+</svg>
